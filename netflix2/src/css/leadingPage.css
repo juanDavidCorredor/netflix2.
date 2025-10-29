@@ -1,0 +1,105 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.leading-todo {
+  padding-bottom: 60px;
+}
+
+.leading-page-container {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+
+.fondo{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -20;
+  filter: brightness(0.5);
+}
+
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding: 0 10rem;
+}
+
+
+
+.tendencia-section {
+  background-color: #000000;
+  padding: 20px 40px;
+  color: #ffffff;
+}
+
+.tendencia-titulo {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+}
+
+
+.tendencia-info {
+  flex-basis: 40%;
+  max-width: 450px;
+  text-align: left;
+  font-size: 1.2rem;
+}
+
+.tendencia-info p {
+  font-size: 2rem;
+  line-height: 1.6;
+}
+
+
+.text-2 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.text_grande {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.button{
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:active{
+  transform: scale(0.95);
+  background-color: #000000;
+  border: 2px solid #e50914;
+}

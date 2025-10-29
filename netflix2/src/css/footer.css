@@ -1,0 +1,36 @@
+.footer {
+  position: fixed; /* Fija el footer a la ventana */
+  bottom: 0; /* Lo posiciona en la parte inferior */
+  overflow: hidden; /* Oculta el texto que se sale del contenedor */
+  width: 100%; /* Asegura que ocupe todo el ancho */
+  z-index: 1000; /* Se asegura que esté por encima de otros elementos */
+  background-color:  #090000;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px; /* Ajustamos un poco el padding */
+  box-sizing: border-box;
+  border-top: 3px solid #ff0000; 
+  background-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(29, 0, 0, 0.5),
+    rgba(0, 0, 0, 0)
+  );
+}
+
+@keyframes moveText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.footer p {
+  
+  animation: moveText 20s linear infinite;
+  white-space: nowrap;
+}
